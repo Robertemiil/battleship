@@ -1,3 +1,3 @@
 export default{
-  "presets": [["@babel/preset-env", {target:{node: "current"}}]]
+  "presets": [["@babel/preset-env", {targets:{node: "current"}}]]
 }
