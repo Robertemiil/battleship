@@ -1,1 +1,1 @@
-const init = 'hello world'
+const init = "hello world";

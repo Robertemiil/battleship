@@ -34,12 +34,13 @@ export default {
         test: /\.(png|svg|jpg|jpeg|gif)$/i,
         type: "asset/resource",
       },
-      {test: /\.js$/i,
+      {
+        test: /\.js$/i,
         exclude: /node_modules/,
-        use:{
-            loader: "babel-loader",
-        }
-      }
+        use: {
+          loader: "babel-loader",
+        },
+      },
     ],
   },
 };
