@@ -54,6 +54,7 @@ const gameBoard = () => {
         board,
         placeShip,
         receiveAttack,
+        allShipsSunk
     };
 };
 
