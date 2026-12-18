@@ -6,6 +6,7 @@ const gameBoard = () => {
             ship: null,
         }))
     );
+    const ships =[]
 
     function receiveAttack(row, column) {
         
@@ -41,8 +42,12 @@ const gameBoard = () => {
         coordinates.forEach(([r, c]) => {
             board[r][c].ship = ship;
         });
-
+        ships.push(ship)
         return true;
+    }
+    function allShipsSunk(){
+    return ships.every((ship)=>ship.isSunk())
+    
     }
 
     return {
